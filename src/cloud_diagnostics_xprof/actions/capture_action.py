@@ -44,7 +44,7 @@ _PYTORCH_CAPTURE_COMMAND = (
     ' {duration} --logdir {log_directory}'
 )
 _UPLOAD_PROFILE_COMMAND = (
-    'gsutil cp $(ls tmp/tensorboard/{session_id}/plugins/profile/*/*xplane.pb|'
+    'gcloud storage cp $(ls tmp/tensorboard/{session_id}/plugins/profile/*/*xplane.pb|'
     ' tail -1)'
     ' {log_directory}/tensorboard/plugins/profile/session_{session_id}/{host}.xplane.pb'
 )

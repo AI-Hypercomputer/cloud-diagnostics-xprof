@@ -739,7 +739,7 @@ For JAX, `xprofiler` requires the
 [tensorboard-plugin-profile](https://pypi.org/project/tensorboard-plugin-profile)
 package and must also be available on target VMs.
 
-> Note: `xprofiler` uses `gsutil` to move files to GCS bucket from target VM.
+> Note: `xprofiler` uses `gcloud storage` to move files to GCS bucket from target VM.
 > VMs must have `gcloud` pre-installed.
 
 ```bash
