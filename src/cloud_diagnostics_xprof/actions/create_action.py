@@ -159,7 +159,7 @@ _STARTUP_ENTRY_STRING: str = r"""#! /bin/bash
 python3 -c "print(r'''{STARTUP_SCRIPT_STRING}''')" > startup.sh
 chmod 775 startup.sh
 . ./startup.sh &> startup_output.log
-gsutil cp startup_output* {LOG_DIRECTORY}/{INSTANCE_NAME}
+gcloud storage cp startup_output* {LOG_DIRECTORY}/{INSTANCE_NAME}
 """
 
 # Used for creating the VM instance.

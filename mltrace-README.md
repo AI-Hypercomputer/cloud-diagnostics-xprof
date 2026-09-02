@@ -175,7 +175,7 @@ gcloud logging copy ${LOG_SINK} storage.googleapis.com/${BUCKET} --location=glob
 # 2. Download logs from GCS.
 mkdir logs
 PATH= ..  # Find the GCS path to the log files.
-gsutil -m cp -r "gs://${BUCKET}/{$PATH}" logs/
+gcloud storage cp --recursive "gs://${BUCKET}/{$PATH}" logs/
 
 # 3. Merge the log files with the below python commands, if multiple files are created.
 import pandas as pd
